@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SitePerHour — Google Search Ads Playbook ($2/zi)</title>
+  <style>
+    :root { --primary:#3b82f6; --bg:#0f172a; --card:#1e293b; --text:#f1f5f9; --muted:#94a3b8; --border:#334155; --success:#22c55e; --warn:#f59e0b; --danger:#ef4444; }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;font-size:15px}
+    .doc{max-width:820px;margin:0 auto;padding:48px 28px 80px}
+    h1{font-size:1.8rem;margin-bottom:8px} h1 span{color:var(--primary)}
+    h2{color:var(--primary);margin:36px 0 12px;padding-bottom:6px;border-bottom:2px solid var(--border)}
+    h3{margin:22px 0 10px;font-size:1.05rem;color:#e2e8f0}
+    p,li{color:#cbd5e1;margin-bottom:8px}
+    ol,ul{margin:0 0 16px 22px}
+    code{font-family:ui-monospace,monospace;background:var(--card);padding:2px 7px;border-radius:4px;border:1px solid var(--border);font-size:.85em}
+    pre{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:14px 16px;overflow-x:auto;margin:12px 0 18px;font-size:.82rem;line-height:1.5;color:#e2e8f0;white-space:pre-wrap}
+    .callout{background:var(--card);border-left:4px solid var(--primary);padding:14px 18px;margin:16px 0;border-radius:0 8px 8px 0}
+    .callout.warn{border-left-color:var(--warn)}
+    .callout.ok{border-left-color:var(--success)}
+    .callout.danger{border-left-color:var(--danger)}
+    a{color:var(--primary)}
+    table{width:100%;border-collapse:collapse;margin:14px 0 20px;font-size:.9rem}
+    th,td{border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top}
+    th{background:var(--card);color:var(--primary)}
+    .tag{display:inline-block;font-size:.72rem;padding:2px 8px;border-radius:999px;border:1px solid var(--border);color:var(--muted);margin-right:6px}
+    .copy-block{background:#0b1220;border:1px dashed var(--border);border-radius:8px;padding:12px 14px;margin:10px 0 16px}
+    .muted{color:var(--muted);font-size:.9rem}
+    .check li{list-style:none;margin-left:0}
+    .check{margin-left:0;padding-left:0}
+    .check li::before{content:"☐ ";color:var(--primary)}
+  </style>
+</head>
+<body>
+  <div class="doc">
+    <h1>Google Search Ads — <span>$2 / zi</span></h1>
+    <p class="muted">Playbook compliant pentru SitePerHour. Lipesti setările în Google Ads și pornești. Fără Meta / Worldwide / US la start.</p>
+
+    <div class="callout ok">
+      <strong>Decizii blocate:</strong>
+      Google Search only · buget <code>$2/zi</code> (~$60/lună) · geo <strong>Moldova + România</strong> · limba <strong>RO</strong> · landing cu UTM mai jos.
+    </div>
+
+    <h2>1. De ce MD + RO (nu world / US)</h2>
+    <table>
+      <tr><th>Geo</th><th>La $2/zi</th></tr>
+      <tr><td>Moldova + România</td><td><strong>Da</strong> — CPC realist, limba ta, încredere locală</td></tr>
+      <tr><td>Europa EN</td><td>Nu acum — un click poate costa tot bugetul zilei</td></tr>
+      <tr><td>America</td><td>Nu — CPC prea mare</td></tr>
+      <tr><td>Worldwide</td><td>Nu — ardere de buget</td></tr>
+    </table>
+    <p>Așteptare realistă: ~1–4 click-uri / zi. Obiectiv = lead-uri calificate, nu volum.</p>
+
+    <h2>2. Policy — ca să nu încalci regulile Google</h2>
+    <div class="callout warn">
+      Google verifică textul ad + landing. Dacă claim-ul din ad nu e pe pagină (sau e exagerat), ad-ul e respins sau contul riscă restriții.
+    </div>
+    <h3>Permis (folosește)</h3>
+    <ul>
+      <li>Beneficii reale: site clar, consultație gratuită, răspuns în 24h, preț transparent</li>
+      <li>Geo onest: „Moldova &amp; România”</li>
+      <li>CTA: „Contactează-mă”, „Spune-mi obiectivul”</li>
+      <li>Preț doar dacă e pe landing (ex. de la $497) — același mesaj pe site</li>
+    </ul>
+    <h3>Interzis / riscant (nu folosi)</h3>
+    <ul>
+      <li>„Garantăm locul 1 pe Google” / „Lead-uri garantate”</li>
+      <li>„Cel mai bun / #1 din Moldova” fără dovadă verificabilă</li>
+      <li>„De la $0” / prețuri fantomă / „îmbogățire rapidă”</li>
+      <li>Clickbait tip „Nu crezi ce s-a întâmplat…”</li>
+      <li>Targetare pe date sensibile (sănătate, etnie, religie etc. — Meta; pe Search evită keywords de tip scam)</li>
+    </ul>
+
+    <h2>3. Setup campanie (pas cu pas)</h2>
+    <ol>
+      <li>Deschide <a href="https://ads.google.com" target="_blank" rel="noopener">ads.google.com</a> → New campaign</li>
+      <li>Goal: <strong>Leads</strong> (sau Create campaign without a goal’s guidance)</li>
+      <li>Type: <strong>Search</strong></li>
+      <li>Dezactivează: <strong>Display Network</strong> + <strong>Search Partners</strong> (lasă doar Google Search)</li>
+      <li>Locations: <strong>Moldova</strong> + <strong>Romania</strong> → Presence: <em>People in or regularly in your locations</em></li>
+      <li>Languages: <strong>Romanian</strong></li>
+      <li>Budget: <strong>$2.00 / day</strong></li>
+      <li>Bidding: <strong>Maximize clicks</strong> cu <strong>bid cap $1.00</strong> (ajustezi 0.80–1.20 după 7 zile)</li>
+      <li>Ad schedule (opțional dar recomandat): Luni–Duminică <strong>09:00–21:00</strong> (Europe/Chisinau)</li>
+      <li>1 Ad group: <code>Creare site RO</code></li>
+    </ol>
+
+    <h2>4. Landing + UTM (copiază exact)</h2>
+    <div class="copy-block">
+      <code>https://siteperhour.com/ro?utm_source=google&amp;utm_medium=cpc&amp;utm_campaign=ro_creare_site&amp;utm_content=rsa1#contact</code>
+    </div>
+    <p>Final URL în ad = linkul de mai sus. Formularul de pe site e deja conectat la Gmail.</p>
+
+    <h2>5. Keywords (puține, înguste)</h2>
+    <p>Match: <strong>Phrase</strong> <code>"..."</code> și 1–2 <strong>Exact</strong> <code>[...]</code>. Nu pune Broad la start.</p>
+    <pre>"creare site"
+"creare site moldova"
+"creare site chisinau"
+"creare site romania"
+"site firma"
+"site pentru firma"
+"dezvoltare web moldova"
+"agenție web moldova"
+[creare site pret]
+[cat costa un site]</pre>
+    <p class="muted">Dacă Search volume e foarte mic pe unele, lasă-le — la $2/zi e ok să fie îngust.</p>
+
+    <h2>6. Negative keywords (obligatorii)</h2>
+    <p>Campaign-level negatives (adaugă ca Phrase sau Exact):</p>
+    <pre>gratis
+free
+tutorial
+curs
+cursuri
+job
+angajare
+salariu
+angajat
+template
+wordpress.com
+wix
+shopify trial
+canva
+diy
+pdf
+download
+html css
+student
+tema wordpress
+plugin</pre>
+
+    <h2>7. Responsive Search Ad — text gata de lipit</h2>
+    <p><span class="tag">RSA</span> Minim 3 headlines + 2 descriptions. Ideal: 8–10 headlines, 3–4 descriptions.</p>
+
+    <h3>Headlines (max 30 caractere fiecare)</h3>
+    <pre>Site care aduce clienți
+Consultație gratuită
+Preț transparent
+Site rapid &amp; clar
+Moldova &amp; România
+Răspuns în 24h
+De la idee la lansare
+Fără intermediari
+Spune-mi obiectivul
+Creare site profesionist
+Web care convertește
+Plan clar, fără surprize</pre>
+
+    <h3>Descriptions (max 90 caractere)</h3>
+    <pre>Îți fac un site clar, rapid, axat pe clienți. Consultație gratuită — răspund în 24h.
+Ai nevoie de site pentru firmă? Plan + preț transparent. Contactează-mă azi.
+Ajut afaceri din MD &amp; RO să arate serioase online și să primească solicitări.</pre>
+
+    <h3>Path fields (opțional, sub URL)</h3>
+    <pre>Path 1: site
+Path 2: consultatie</pre>
+
+    <h3>Sitelinks</h3>
+    <table>
+      <tr><th>Text</th><th>URL</th><th>Desc scurtă</th></tr>
+      <tr><td>Contact</td><td><code>.../ro#contact</code> (+ UTM)</td><td>Scrie-mi în 1 minut</td></tr>
+      <tr><td>Proiecte</td><td><code>.../ro#projects</code></td><td>Vezi lucrări reale</td></tr>
+      <tr><td>Servicii</td><td><code>.../ro#services</code></td><td>Ce câștigi lucrând cu mine</td></tr>
+    </table>
+
+    <h3>Callouts</h3>
+    <pre>Consultație gratuită
+Răspuns în 24h
+Preț transparent
+Fără intermediari</pre>
+
+    <h2>8. Checklist înainte de Publish</h2>
+    <ul class="check">
+      <li>Search only (fără Display / Partners)</li>
+      <li>Locații: Moldova + România, Presence</li>
+      <li>Limbă: Romanian</li>
+      <li>Buget $2/zi + bid cap ~$1</li>
+      <li>Keywords phrase/exact (fără Broad)</li>
+      <li>Negatives adăugate</li>
+      <li>RSA fără „garantat / #1 / îmbogățire”</li>
+      <li>Final URL cu UTM → #contact</li>
+      <li>Formular testat (trimite un mesaj de test)</li>
+      <li>Conversion (opțional săpt. 1): Google Ads tag pe thank-you / pe submit — poți adăuga după ce ai click-uri</li>
+    </ul>
+
+    <h2>9. După 7–14 zile — ce ajustezi</h2>
+    <ul>
+      <li>Search terms report → adaugă negatives noi (job, free, etc.)</li>
+      <li>Dacă CPC &gt; $1.5 des: îngustează keywords (doar exact pe cele care aduc formulare)</li>
+      <li>Dacă 0 impresii: relaxează puțin phrase list (păstrează negatives)</li>
+      <li>Nu crește geo la EU/US până nu ai măcar câteva conversații calificate din MD/RO</li>
+    </ul>
+
+    <div class="callout danger">
+      <strong>Nu acum:</strong> Performance Max, Display, Meta, Worldwide, „guaranteed ranking”. Diluează $2/zi și cresc riscul de policy / bani aruncați.
+    </div>
+
+    <h2>10. Varianta EN (doar când crești bugetul)</h2>
+    <p class="muted">Păstrează separat. Nu amesteca în aceeași campanie RO.</p>
+    <pre>Campaign: SitePerHour EN | Websites (budget separat, min. $5–10/zi)
+Geo: Romania + Moldova (EN speakers) SAU UK/IE mai târziu
+Landing: https://siteperhour.com/en?...#contact
+Headlines: More clients online / Clear website that converts / Free consult</pre>
+
+    <div class="callout ok">
+      Gata de execuție: deschizi Google Ads → copiezi secțiunile 3–7 → Publish. Dacă un ad e respins, trimite screenshot-ul și ajustăm textul fără a încălca policy.
+    </div>
+  </div>
+</body>
+</html>
