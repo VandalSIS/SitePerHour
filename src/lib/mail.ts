@@ -11,7 +11,8 @@ export function escapeHtml(value: unknown): string {
 
 export function getMailConfig() {
   const user = process.env.GMAIL_USER?.trim();
-  const pass = process.env.GMAIL_APP_PASSWORD?.trim();
+  // App Passwords are often copied with spaces — Gmail expects 16 chars continuous
+  const pass = process.env.GMAIL_APP_PASSWORD?.trim().replace(/\s+/g, "");
   const to = process.env.CONTACT_TO?.trim() || user;
 
   if (!user || !pass) {
