@@ -47,9 +47,9 @@ const ro = {
     title: "Un partener de partea ta — nu încă un furnizor",
     subtitle:
       "Primești un plan clar, sfaturi sincere și o prezență online care face afacerea mai ușor de încredere și mai ușor de ales.",
-    heading: "Mă interesează rezultatul tău, nu stack-ul meu.",
+    heading: "Ne interesează rezultatul tău, nu stack-ul nostru.",
     desc1:
-      "SitePerHour e din Chișinău. De peste 5 ani ajutăm fondatori, clinici, magazine și echipe să aibă o prezență digitală care chiar aduce oameni — nu doar o pagină frumoasă pe care nimeni nu o folosește.",
+      "Suntem din Chișinău. De peste 5 ani ajutăm fondatori, clinici, magazine și echipe să aibă o prezență digitală care chiar aduce oameni — nu doar o pagină frumoasă pe care nimeni nu o folosește.",
     desc2:
       "Vorbești direct cu noi. Definim ce înseamnă succes pentru tine (apeluri, programări, vânzări), apoi construim și rulăm ce te duce acolo. Un partener, responsabilitate clară, fără intermediari.",
     stats: {
@@ -235,7 +235,7 @@ const ro = {
     back: "Înapoi la pagina principală",
     s1Title: "1. Cine suntem",
     s1Body:
-      "SitePerHour este o agenție digitală din Chișinău, Moldova. Pentru contact, folosește doar formularul de pe site.",
+      "Suntem o agenție digitală din Chișinău, Moldova. Pentru contact, folosește doar formularul de pe site.",
     s2Title: "2. Ce date colectăm",
     s2Body:
       "Când folosești formularul de contact colectăm numele, emailul, subiectul și mesajul ca să îți putem răspunde. Log-urile serverului pot include IP și date tehnice pentru securitate și livrare.",

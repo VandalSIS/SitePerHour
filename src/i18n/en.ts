@@ -47,9 +47,9 @@ const en = {
     title: "Someone in your corner — not another vendor",
     subtitle:
       "You get a clear plan, honest advice, and work that makes your business easier to trust and easier to buy from.",
-    heading: "I care about your outcome, not my stack.",
+    heading: "We care about your outcome, not our stack.",
     desc1:
-      "SitePerHour is based in Chișinău. For 5+ years we've helped founders, clinics, shops and teams get a digital presence that actually brings people to them — not just a pretty page that sits unused.",
+      "We're based in Chișinău. For 5+ years we've helped founders, clinics, shops and teams get a digital presence that actually brings people to them — not just a pretty page that sits unused.",
     desc2:
       "You talk to us directly. We define what success looks like for you (calls, bookings, sales), then build and run what gets you there. One partner, clear ownership, no middlemen.",
     stats: {
@@ -235,7 +235,7 @@ const en = {
     back: "Back to home",
     s1Title: "1. Who we are",
     s1Body:
-      "SitePerHour is a digital agency based in Chișinău, Moldova. For contact, use only the form on the website.",
+      "We're a digital agency based in Chișinău, Moldova. For contact, use only the form on the website.",
     s2Title: "2. What we collect",
     s2Body:
       "When you use the contact form we collect your name, email, subject and message so we can reply. Server logs may include IP address and basic technical data needed for security and delivery.",
