@@ -16,11 +16,6 @@ export function getOrganizationSchema(locale: Locale) {
       logo: "https://siteperhour.com/favicon.ico",
       image: "https://siteperhour.com/hero-bg.svg",
       inLanguage: locale,
-      founder: {
-        "@type": "Person",
-        name: "Mihail Mihail",
-        jobTitle: "Full-Stack Web Developer & Digital Marketing Specialist",
-      },
       address: {
         "@type": "PostalAddress",
         addressLocality: "Chișinău",

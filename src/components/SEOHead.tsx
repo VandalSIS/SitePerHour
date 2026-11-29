@@ -39,7 +39,7 @@ const SEOHead = ({
       <title>{fullTitle}</title>
       <meta name="description" content={description} />
       <meta name="keywords" content={keywords} />
-      <meta name="author" content="Mihail Mihail - SitePerHour" />
+      <meta name="author" content="SitePerHour" />
       <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
       <meta name="language" content="English" />
       <meta name="geo.region" content="MD" />

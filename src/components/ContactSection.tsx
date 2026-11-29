@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Send, MapPin, User } from "lucide-react";
+import { Send, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -158,22 +158,6 @@ const ContactSection = () => {
             <Card className="bg-card border-border/50">
               <CardContent className="p-6 flex items-start gap-4">
                 <div className="bg-muted p-3 rounded-full">
-                  <User className="h-5 w-5 text-primary" />
-                </div>
-                <div>
-                  <h4 className="font-medium text-white">
-                    {t("contact.nameLabel")}
-                  </h4>
-                  <p className="text-white font-medium">Mihail Mihail</p>
-                  <p className="text-sm text-muted-foreground mt-1">
-                    {t("contact.formOnlyHint")}
-                  </p>
-                </div>
-              </CardContent>
-            </Card>
-            <Card className="bg-card border-border/50">
-              <CardContent className="p-6 flex items-start gap-4">
-                <div className="bg-muted p-3 rounded-full">
                   <MapPin className="h-5 w-5 text-primary" />
                 </div>
                 <div>
@@ -181,6 +165,9 @@ const ContactSection = () => {
                     {t("contact.location")}
                   </h4>
                   <p className="text-white">Chișinău, Moldova</p>
+                  <p className="text-sm text-muted-foreground mt-1">
+                    {t("contact.formOnlyHint")}
+                  </p>
                 </div>
               </CardContent>
             </Card>

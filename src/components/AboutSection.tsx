@@ -93,12 +93,12 @@ const AboutSection = () => {
 
               {/* Code */}
               <div className="p-6 font-mono text-sm leading-relaxed">
-                <div className="text-purple-400">const <span className="text-blue-300">developer</span> = {`{`}</div>
+                <div className="text-purple-400">const <span className="text-blue-300">agency</span> = {`{`}</div>
                 <div className="pl-4">
-                  <span className="text-yellow-300">name</span>: <span className="text-green-300">"Mihail Mihail"</span>,
+                  <span className="text-yellow-300">name</span>: <span className="text-green-300">"SitePerHour"</span>,
                 </div>
                 <div className="pl-4">
-                  <span className="text-yellow-300">role</span>: <span className="text-green-300">"Full-Stack Developer"</span>,
+                  <span className="text-yellow-300">role</span>: <span className="text-green-300">"Digital Agency"</span>,
                 </div>
                 <div className="pl-4">
                   <span className="text-yellow-300">location</span>: <span className="text-green-300">"Chișinău, MD"</span>,

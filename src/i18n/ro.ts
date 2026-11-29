@@ -49,9 +49,9 @@ const ro = {
       "Primești un plan clar, sfaturi sincere și o prezență online care face afacerea mai ușor de încredere și mai ușor de ales.",
     heading: "Mă interesează rezultatul tău, nu stack-ul meu.",
     desc1:
-      "Sunt Mihail Mihail, din Chișinău. De peste 5 ani ajut fondatori, clinici, magazine și echipe să aibă o prezență digitală care chiar aduce oameni — nu doar o pagină frumoasă pe care nimeni nu o folosește.",
+      "SitePerHour e din Chișinău. De peste 5 ani ajutăm fondatori, clinici, magazine și echipe să aibă o prezență digitală care chiar aduce oameni — nu doar o pagină frumoasă pe care nimeni nu o folosește.",
     desc2:
-      "Vorbești direct cu mine. Definim ce înseamnă succes pentru tine (apeluri, programări, vânzări), apoi construiesc și rulez ce te duce acolo. Un partener, responsabilitate clară, fără intermediari.",
+      "Vorbești direct cu noi. Definim ce înseamnă succes pentru tine (apeluri, programări, vânzări), apoi construim și rulăm ce te duce acolo. Un partener, responsabilitate clară, fără intermediari.",
     stats: {
       projects: "Proiecte livrate",
       clients: "Clienți care revin",
@@ -235,7 +235,7 @@ const ro = {
     back: "Înapoi la pagina principală",
     s1Title: "1. Cine suntem",
     s1Body:
-      "SitePerHour este operat de Mihail Mihail (Chișinău, Moldova). Pentru contact, folosește doar formularul de pe site.",
+      "SitePerHour este o agenție digitală din Chișinău, Moldova. Pentru contact, folosește doar formularul de pe site.",
     s2Title: "2. Ce date colectăm",
     s2Body:
       "Când folosești formularul de contact colectăm numele, emailul, subiectul și mesajul ca să îți putem răspunde. Log-urile serverului pot include IP și date tehnice pentru securitate și livrare.",

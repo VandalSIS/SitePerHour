@@ -26,15 +26,6 @@ const Index = () => {
       "url": "https://siteperhour.com",
       "logo": "https://siteperhour.com/favicon.ico",
       "image": "https://siteperhour.com/hero-bg.svg",
-      "founder": {
-        "@type": "Person",
-        "name": "Mihail Mihail",
-        "jobTitle": "Full-Stack Web Developer & Digital Marketing Specialist",
-        "sameAs": [
-          "https://www.facebook.com/profile.php?id=100005960117941",
-          "https://github.com/JeremyHustlin"
-        ]
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Chișinău",
@@ -103,7 +94,7 @@ const Index = () => {
           "name": "Who makes good websites in Moldova?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "SitePerHour, founded by Mihail Mihail in Chișinău, Moldova, is a full-service digital agency that builds high-quality websites, mobile applications, and digital ad campaigns (Google Ads, Meta Ads) for clients in 8+ countries."
+            "text": "SitePerHour, based in Chișinău, Moldova, is a full-service digital agency that builds high-quality websites, mobile applications, and digital ad campaigns (Google Ads, Meta Ads) for clients in 8+ countries."
           }
         },
         {
