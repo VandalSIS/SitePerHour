@@ -482,7 +482,7 @@ const PricingCustom = () => {
             </Button>
             <Button size="lg" variant="outline">
               <Phone className="h-4 w-4 mr-2" />
-              <a href="tel:+37379331104">Schedule a Call</a>
+              <a href="#contact">Schedule a Call</a>
             </Button>
           </div>
         </div>

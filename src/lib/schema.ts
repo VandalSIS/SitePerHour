@@ -28,9 +28,8 @@ export function getOrganizationSchema(locale: Locale) {
       },
       contactPoint: {
         "@type": "ContactPoint",
-        telephone: "+37379331104",
-        email: "mihail.mihai2001@gmail.com",
         contactType: "customer service",
+        url: `${baseUrl}#contact`,
         availableLanguage: ["English", "Romanian", "Russian"],
       },
       areaServed: "Worldwide",

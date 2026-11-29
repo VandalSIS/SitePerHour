@@ -43,8 +43,7 @@ const Index = () => {
       "contactPoint": [
         {
           "@type": "ContactPoint",
-          "telephone": "+37379331104",
-          "email": "mihail.mihai2001@gmail.com",
+          "url": "https://siteperhour.com/en#contact",
           "contactType": "customer service",
           "availableLanguage": ["English", "Romanian", "Russian"]
         }

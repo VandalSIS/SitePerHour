@@ -155,12 +155,13 @@ const ro = {
     successTitle: "Mesaj trimis!",
     successDesc: "Mulțumesc — îți răspund în 24 de ore cu pași clari.",
     errorTitle: "Eroare la trimitere",
-    errorDesc: "Încearcă din nou sau scrie-mi direct pe email.",
+    errorDesc: "Încearcă din nou peste puțin, sau reîncarcă pagina și retrimite formularul.",
     errorFields: "Te rugăm să completezi câmpurile obligatorii",
     phone: "Telefon",
     emailLabel: "Email",
     location: "Locație",
     nameLabel: "Nume",
+    formOnlyHint: "Contact doar prin formularul de pe pagină — răspund în 24h.",
   },
   stack: {
     badge: "În spatele scenei",
@@ -234,25 +235,25 @@ const ro = {
     back: "Înapoi la pagina principală",
     s1Title: "1. Cine suntem",
     s1Body:
-      "SitePerHour este operat de Mihail Mihail (Chișinău, Moldova). Contact: mihail.mihai2001@gmail.com, +373 79 33 11 04.",
+      "SitePerHour este operat de Mihail Mihail (Chișinău, Moldova). Pentru contact, folosește doar formularul de pe site.",
     s2Title: "2. Ce date colectăm",
     s2Body:
       "Când folosești formularul de contact colectăm numele, emailul, subiectul și mesajul ca să îți putem răspunde. Log-urile serverului pot include IP și date tehnice pentru securitate și livrare.",
     s3Title: "3. Cookie-uri",
     s3Body:
-      "Esențiale: salvăm local alegerea ta (sph_cookie_consent) — Accept toate / Doar esențiale. Analiză (opțional): dacă alegi Accept toate, încărcăm Vercel Analytics pentru vizite. Nu folosim cookie-uri de publicitate by default pe acest site.",
+      "Esențiale: salvăm local alegerea ta (sph_cookie_consent) — Accept toate / Doar esențiale. Analiză (opțional): dacă alegi Accept toate, încărcăm analytics pentru vizite. Nu folosim cookie-uri de publicitate by default pe acest site.",
     s4Title: "4. Temei legal (GDPR)",
     s4Body:
       "Datele din formular: interes legitim / pași precontractuali ca să răspundem solicitării. Cookie-uri de analiză: consimțământul tău. Poți retrage consimțământul ștergând datele site-ului sau alegând din nou Doar esențiale după clear localStorage.",
     s5Title: "5. Cât timp păstrăm datele",
     s5Body:
-      "Emailurile de contact se păstrează cât e necesar pentru solicitare și evidențe normale de business, apoi se șterg sau se arhivează în siguranță. Datele de analytics sunt procesate de Vercel conform termenilor lor.",
+      "Mesajele de contact se păstrează cât e necesar pentru solicitare și evidențe normale de business, apoi se șterg sau se arhivează în siguranță. Datele de analytics sunt procesate de furnizorul de hosting conform termenilor lor.",
     s6Title: "6. Drepturile tale",
     s6Body:
-      "Poți cere acces, corectare, ștergere, restricționare sau opoziție privind datele tale și poți depune plângere la o autoritate de supraveghere. Scrie la mihail.mihai2001@gmail.com pentru a-ți exercita drepturile.",
+      "Poți cere acces, corectare, ștergere, restricționare sau opoziție privind datele tale și poți depune plângere la o autoritate de supraveghere. Folosește formularul de contact de pe site pentru a-ți exercita drepturile.",
     s7Title: "7. Transferuri",
     s7Body:
-      "Hosting-ul și emailul pot procesa date în UE/SUA prin furnizori (ex. Vercel, Google). Folosim furnizori cu garanții adecvate.",
+      "Hosting-ul și livrarea mesajelor pot procesa date în UE/SUA prin furnizorii noștri. Folosim furnizori cu garanții adecvate.",
   },
 };
 

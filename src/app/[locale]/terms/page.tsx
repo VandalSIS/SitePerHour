@@ -24,20 +24,20 @@ export default function TermsPage() {
         "Folosind siteperhour.com, ești de acord să folosești site-ul doar în scopuri legale și să nu abuzezi de formularul de contact.",
         "Serviciile (site-uri, ads, mentenanță) se acordă pe bază de ofertă / contract separat. Prețurile de pe site sunt orientative.",
         "Conținutul site-ului aparține SitePerHour / Mihail Mihail, cu excepția proiectelor clienților prezentate cu acord.",
-        "Pentru întrebări: mihail.mihai2001@gmail.com",
+        "Pentru întrebări folosește formularul de contact de pe site.",
       ]
     : isRu
       ? [
           "Используя siteperhour.com, вы соглашаетесь использовать сайт законно и не злоупотреблять формой контакта.",
           "Услуги (сайты, реклама, поддержка) оказываются по отдельному предложению / договору. Цены на сайте ориентировочные.",
           "Контент сайта принадлежит SitePerHour / Mihail Mihail, кроме клиентских проектов, показанных с согласия.",
-          "Вопросы: mihail.mihai2001@gmail.com",
+          "Вопросы — только через форму контакта на сайте.",
         ]
       : [
           "By using siteperhour.com you agree to use the site lawfully and not to abuse the contact form.",
           "Services (websites, ads, maintenance) are provided under a separate quote or contract. Prices on the site are indicative.",
           "Site content belongs to SitePerHour / Mihail Mihail, except client projects shown with permission.",
-          "Questions: mihail.mihai2001@gmail.com",
+          "For questions, use only the contact form on the website.",
         ];
 
   return (

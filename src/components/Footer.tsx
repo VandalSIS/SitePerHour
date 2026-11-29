@@ -1,6 +1,6 @@
 "use client";
 
-import { Github, Facebook, Mail, Phone } from "lucide-react";
+import { Github, Facebook } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { usePathname } from "next/navigation";
 
@@ -50,20 +50,6 @@ const Footer = () => {
           >
             <Github size={32} />
           </a>
-          <a
-            href="mailto:mihail.mihai2001@gmail.com"
-            aria-label="Email"
-            className="text-white hover:text-primary transition-colors transform hover:scale-125 duration-300"
-          >
-            <Mail size={32} />
-          </a>
-          <a
-            href="tel:+37379331104"
-            aria-label="Phone"
-            className="text-white hover:text-primary transition-colors transform hover:scale-125 duration-300"
-          >
-            <Phone size={32} />
-          </a>
         </div>
         <div className="flex flex-wrap justify-center gap-4 mt-4">
           <a href="#home" className="text-white/90 hover:text-primary transition-colors underline-offset-4 hover:underline text-lg">Home</a>
@@ -73,9 +59,10 @@ const Footer = () => {
           <a href="#contact" className="text-white/90 hover:text-primary transition-colors underline-offset-4 hover:underline text-lg">Contact</a>
         </div>
         <div className="mt-2 text-lg text-white/80 font-semibold">
-          <div>Chisinau, Moldova</div>
-          <div>Email: <a href="mailto:mihail.mihai2001@gmail.com" className="hover:text-primary transition-colors underline underline-offset-4">mihail.mihai2001@gmail.com</a></div>
-          <div>Phone: <a href="tel:+37379331104" className="hover:text-primary transition-colors underline underline-offset-4">+373 79 33 11 04</a></div>
+          <div>Chișinău, Moldova</div>
+          <div className="text-base font-medium text-white/70 mt-1">
+            {t("contact.formOnlyHint")}
+          </div>
         </div>
         <div className="w-full border-t border-border pt-6 mt-6 flex flex-col md:flex-row gap-2 justify-center items-center text-base text-white/80">
           <span>© 2026 SitePerHour. {t('footer.allRightsReserved')}</span>

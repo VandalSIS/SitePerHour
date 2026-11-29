@@ -69,11 +69,8 @@ const PrivacyPolicy = () => {
           <section>
             <h2 className="text-2xl font-semibold mb-4 text-white">5. Contact Us</h2>
             <p>
-              If you have any questions about this Privacy Policy, please contact us at:
-              <br />
-              <a href="mailto:mihail.mihai2001@gmail.com" className="text-primary hover:underline">
-                mihail.mihai2001@gmail.com
-              </a>
+              If you have any questions about this Privacy Policy, please use the
+              contact form on the website.
             </p>
           </section>
 

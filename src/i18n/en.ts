@@ -155,12 +155,13 @@ const en = {
     successTitle: "Message sent!",
     successDesc: "Thanks — I'll get back within 24 hours with clear next steps.",
     errorTitle: "Failed to send",
-    errorDesc: "Please try again or email me directly.",
+    errorDesc: "Please try again in a moment, or refresh and resubmit the form.",
     errorFields: "Please fill out all required fields",
     phone: "Phone",
     emailLabel: "Email",
     location: "Location",
     nameLabel: "Name",
+    formOnlyHint: "Contact only through the form on this page — reply within 24h.",
   },
   stack: {
     badge: "Under the hood",
@@ -234,25 +235,25 @@ const en = {
     back: "Back to home",
     s1Title: "1. Who we are",
     s1Body:
-      "SitePerHour is operated by Mihail Mihail (Chișinău, Moldova). Contact: mihail.mihai2001@gmail.com, +373 79 33 11 04.",
+      "SitePerHour is operated by Mihail Mihail (Chișinău, Moldova). For contact, use only the form on the website.",
     s2Title: "2. What we collect",
     s2Body:
       "When you use the contact form we collect your name, email, subject and message so we can reply. Server logs may include IP address and basic technical data needed for security and delivery.",
     s3Title: "3. Cookies",
     s3Body:
-      "Essential: we store your cookie choice locally (sph_cookie_consent) so we remember Accept all / Essential only. Analytics (optional): if you choose Accept all, we load Vercel Analytics to measure visits. No advertising cookies are used by default on this site.",
+      "Essential: we store your cookie choice locally (sph_cookie_consent) so we remember Accept all / Essential only. Analytics (optional): if you choose Accept all, we load analytics to measure visits. No advertising cookies are used by default on this site.",
     s4Title: "4. Legal basis (GDPR)",
     s4Body:
       "Contact form data: legitimate interest / contract steps to answer your request. Analytics cookies: your consent. You can withdraw consent by clearing site data or choosing Essential only again after clearing localStorage.",
     s5Title: "5. How long we keep data",
     s5Body:
-      "Contact emails are kept as long as needed to handle your request and for normal business records, then deleted or archived securely. Analytics data is processed by Vercel under their terms.",
+      "Contact messages are kept as long as needed to handle your request and for normal business records, then deleted or archived securely. Analytics data is processed by our hosting provider under their terms.",
     s6Title: "6. Your rights",
     s6Body:
-      "You may request access, correction, deletion, restriction, or objection regarding your personal data, and lodge a complaint with a supervisory authority. Email mihail.mihai2001@gmail.com to exercise these rights.",
+      "You may request access, correction, deletion, restriction, or objection regarding your personal data, and lodge a complaint with a supervisory authority. Use the contact form on the website to exercise these rights.",
     s7Title: "7. Transfers",
     s7Body:
-      "Hosting and email may process data in the EU/US via providers (e.g. Vercel, Google). We use providers that offer appropriate safeguards.",
+      "Hosting and email delivery may process data in the EU/US via our providers. We use providers that offer appropriate safeguards.",
   },
 };
 
