@@ -1,8 +1,15 @@
+"use client";
+
 import { Github, Facebook, Mail, Phone } from "lucide-react";
-import { useTranslation } from 'react-i18next';
+import { useTranslation } from "react-i18next";
+import { usePathname } from "next/navigation";
 
 const Footer = () => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const pathname = usePathname();
+  const locale =
+    pathname?.split("/")[1] || i18n.language?.slice(0, 2) || "en";
+
   return (
     <footer className="w-full bg-gradient-to-tr from-secondary via-background to-primary/10 py-10 px-4 rounded-t-2xl shadow-2xl mt-16 relative overflow-hidden">
       {/* Highly visible, dynamic bubble gum effect bubbles */}
@@ -73,9 +80,21 @@ const Footer = () => {
         <div className="w-full border-t border-border pt-6 mt-6 flex flex-col md:flex-row gap-2 justify-center items-center text-base text-white/80">
           <span>© 2026 SitePerHour. {t('footer.allRightsReserved')}</span>
           <span className="hidden md:inline">|</span>
-          <a id="privacy-policy-section" href="/privacy-policy" className="hover:text-primary transition-colors underline underline-offset-4">{t('footer.privacyPolicy')}</a>
+          <a
+            id="privacy-policy-section"
+            href={`/${locale}/privacy-policy`}
+            className="hover:text-primary transition-colors underline underline-offset-4"
+          >
+            {t("footer.privacyPolicy")}
+          </a>
           <span>•</span>
-          <a id="terms-section" href="/terms" className="hover:text-primary transition-colors underline underline-offset-4">{t('footer.termsConditions')}</a>
+          <a
+            id="terms-section"
+            href={`/${locale}/terms`}
+            className="hover:text-primary transition-colors underline underline-offset-4"
+          >
+            {t("footer.termsConditions")}
+          </a>
         </div>
       </div>
     </footer>

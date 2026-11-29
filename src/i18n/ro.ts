@@ -221,6 +221,39 @@ const ro = {
     contact: "Contact",
     follow: "Urmărește",
   },
+  cookies: {
+    title: "Cookie-uri și confidențialitate",
+    body: "Folosim cookie-uri esențiale ca site-ul să funcționeze. Cu acordul tău, folosim și cookie-uri de analiză (Vercel Analytics) ca să înțelegem traficul. Poți schimba oricând.",
+    privacyLink: "Politica de Confidențialitate",
+    essential: "Doar esențiale",
+    acceptAll: "Accept toate",
+  },
+  privacy: {
+    title: "Politica de Confidențialitate",
+    updated: "Ultima actualizare: noiembrie 2026",
+    back: "Înapoi la pagina principală",
+    s1Title: "1. Cine suntem",
+    s1Body:
+      "SitePerHour este operat de Mihail Mihail (Chișinău, Moldova). Contact: mihail.mihai2001@gmail.com, +373 79 33 11 04.",
+    s2Title: "2. Ce date colectăm",
+    s2Body:
+      "Când folosești formularul de contact colectăm numele, emailul, subiectul și mesajul ca să îți putem răspunde. Log-urile serverului pot include IP și date tehnice pentru securitate și livrare.",
+    s3Title: "3. Cookie-uri",
+    s3Body:
+      "Esențiale: salvăm local alegerea ta (sph_cookie_consent) — Accept toate / Doar esențiale. Analiză (opțional): dacă alegi Accept toate, încărcăm Vercel Analytics pentru vizite. Nu folosim cookie-uri de publicitate by default pe acest site.",
+    s4Title: "4. Temei legal (GDPR)",
+    s4Body:
+      "Datele din formular: interes legitim / pași precontractuali ca să răspundem solicitării. Cookie-uri de analiză: consimțământul tău. Poți retrage consimțământul ștergând datele site-ului sau alegând din nou Doar esențiale după clear localStorage.",
+    s5Title: "5. Cât timp păstrăm datele",
+    s5Body:
+      "Emailurile de contact se păstrează cât e necesar pentru solicitare și evidențe normale de business, apoi se șterg sau se arhivează în siguranță. Datele de analytics sunt procesate de Vercel conform termenilor lor.",
+    s6Title: "6. Drepturile tale",
+    s6Body:
+      "Poți cere acces, corectare, ștergere, restricționare sau opoziție privind datele tale și poți depune plângere la o autoritate de supraveghere. Scrie la mihail.mihai2001@gmail.com pentru a-ți exercita drepturile.",
+    s7Title: "7. Transferuri",
+    s7Body:
+      "Hosting-ul și emailul pot procesa date în UE/SUA prin furnizori (ex. Vercel, Google). Folosim furnizori cu garanții adecvate.",
+  },
 };
 
 export default ro;
