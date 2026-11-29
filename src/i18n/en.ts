@@ -223,7 +223,7 @@ const en = {
   },
   cookies: {
     title: "Cookies & privacy",
-    body: "We use essential cookies to run the site. With your OK, we also use analytics cookies (Vercel Analytics) to understand traffic. You can change this anytime.",
+    body: "We use essential cookies to run the site. With your OK, we also use analytics cookies to understand traffic. You can change this anytime.",
     privacyLink: "Privacy Policy",
     essential: "Essential only",
     acceptAll: "Accept all",

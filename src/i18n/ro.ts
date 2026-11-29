@@ -223,7 +223,7 @@ const ro = {
   },
   cookies: {
     title: "Cookie-uri și confidențialitate",
-    body: "Folosim cookie-uri esențiale ca site-ul să funcționeze. Cu acordul tău, folosim și cookie-uri de analiză (Vercel Analytics) ca să înțelegem traficul. Poți schimba oricând.",
+    body: "Folosim cookie-uri esențiale ca site-ul să funcționeze. Cu acordul tău, folosim și cookie-uri de analiză ca să înțelegem traficul. Poți schimba oricând.",
     privacyLink: "Politica de Confidențialitate",
     essential: "Doar esențiale",
     acceptAll: "Accept toate",
