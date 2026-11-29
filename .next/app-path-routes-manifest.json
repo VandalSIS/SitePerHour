@@ -5,5 +5,7 @@
   "/robots.txt/route": "/robots.txt",
   "/api/contact/route": "/api/contact",
   "/page": "/",
+  "/[locale]/terms/page": "/[locale]/terms",
+  "/[locale]/privacy-policy/page": "/[locale]/privacy-policy",
   "/[locale]/page": "/[locale]"
 }
