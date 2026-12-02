@@ -40,31 +40,54 @@ const ProcessSection = () => {
     };
   }, []);
 
-  // Scrub progress while the tall pin section is on screen (Lenis-safe rAF)
+  // Scrub progress while pinned — lerp so fast scroll still steps smoothly
   useEffect(() => {
     if (!isDesktop) return;
     const section = pinRef.current;
     if (!section) return;
 
+    const n = STEP_KEYS.length;
+    const STEP_COOLDOWN_MS = 340; // min time between step swaps — avoids 01→03 flash
     let running = false;
     let rafId = 0;
+    let targetP = 0;
+    let smoothP = 0;
+    let lastIdx = 0;
+    let lastStepAt = 0;
 
-    const update = () => {
+    const readTarget = () => {
       const rect = section.getBoundingClientRect();
       const total = Math.max(rect.height - window.innerHeight, 1);
       const scrolled = Math.min(Math.max(-rect.top, 0), total);
-      const p = scrolled / total;
-      setProgress(p);
-
-      const idx = Math.min(
-        STEP_KEYS.length - 1,
-        Math.max(0, Math.floor(p * STEP_KEYS.length + 0.001))
-      );
-      setActive((prev) => (prev === idx ? prev : idx));
+      targetP = scrolled / total;
     };
 
     const loop = () => {
-      update();
+      readTarget();
+      // Soft follow: lower = smoother / more lag on fast wheel
+      const delta = targetP - smoothP;
+      const ease = Math.abs(delta) > 0.25 ? 0.12 : 0.07;
+      smoothP += delta * ease;
+      if (Math.abs(delta) < 0.0004) smoothP = targetP;
+
+      setProgress(smoothP);
+
+      // Ideal step from smoothed progress + hysteresis, advance at most ±1 with cooldown
+      const raw = smoothP * n;
+      let ideal = Math.min(n - 1, Math.max(0, Math.floor(raw)));
+      if (ideal > lastIdx && raw < lastIdx + 1.15) ideal = lastIdx;
+      if (ideal < lastIdx && raw > lastIdx - 0.15) ideal = lastIdx;
+
+      if (ideal !== lastIdx) {
+        const now = performance.now();
+        if (now - lastStepAt >= STEP_COOLDOWN_MS) {
+          const next = lastIdx + Math.sign(ideal - lastIdx);
+          lastIdx = next;
+          lastStepAt = now;
+          setActive(next);
+        }
+      }
+
       if (running) rafId = requestAnimationFrame(loop);
     };
 
@@ -73,6 +96,8 @@ const ProcessSection = () => {
         if (entry.isIntersecting) {
           if (!running) {
             running = true;
+            readTarget();
+            smoothP = targetP;
             rafId = requestAnimationFrame(loop);
           }
         } else if (running) {
@@ -84,7 +109,9 @@ const ProcessSection = () => {
     );
 
     io.observe(section);
-    update();
+    readTarget();
+    smoothP = targetP;
+    setProgress(smoothP);
 
     return () => {
       running = false;
@@ -148,10 +175,11 @@ const ProcessSection = () => {
 
   const ActiveVisual = steps[active].Visual;
   const circumference = 2 * Math.PI * 46;
-  const ringProgress = (active + 1) / steps.length;
-  const dashOffset = circumference - circumference * ringProgress;
-  // Tall track: sticky panel stays put, text/circle update as you scroll
-  const trackVh = steps.length * 90;
+  // Ring fills continuously with scroll (smoothed), not only on step jumps
+  const ringProgress = Math.min(1, Math.max(0, progress));
+  const dashOffset = circumference - circumference * Math.max(ringProgress, 0.08);
+  // More scroll distance per step → harder to skip 2–3 at once
+  const trackVh = steps.length * 130;
 
   return (
     <section id="process" className="relative">
@@ -180,10 +208,10 @@ const ProcessSection = () => {
                 <AnimatePresence mode="wait">
                   <motion.div
                     key={steps[active].num}
-                    initial={{ opacity: 0, y: 22 }}
+                    initial={{ opacity: 0, y: 18 }}
                     animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: -16 }}
-                    transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
+                    exit={{ opacity: 0, y: -12 }}
+                    transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
                   >
                     <p className="label-mono text-primary mb-3">
                       {steps[active].num} / 0{steps.length}
@@ -267,7 +295,7 @@ const ProcessSection = () => {
                       strokeLinecap="round"
                       strokeDasharray={circumference}
                       strokeDashoffset={dashOffset}
-                      className="transition-[stroke-dashoffset] duration-500 ease-out drop-shadow-[0_0_8px_rgba(96,165,250,0.45)]"
+                      className="transition-[stroke-dashoffset] duration-150 ease-out drop-shadow-[0_0_8px_rgba(96,165,250,0.45)]"
                     />
                     <defs>
                       <linearGradient
@@ -321,11 +349,11 @@ const ProcessSection = () => {
                     <AnimatePresence mode="wait">
                       <motion.div
                         key={active}
-                        initial={{ opacity: 0, y: 14, scale: 0.92, rotate: -2 }}
+                        initial={{ opacity: 0, y: 12, scale: 0.94, rotate: -1.5 }}
                         animate={{ opacity: 1, y: 0, scale: 1, rotate: 0 }}
-                        exit={{ opacity: 0, y: -12, scale: 0.95, rotate: 2 }}
+                        exit={{ opacity: 0, y: -10, scale: 0.96, rotate: 1.5 }}
                         transition={{
-                          duration: 0.4,
+                          duration: 0.48,
                           ease: [0.22, 1, 0.36, 1],
                         }}
                         className="relative"
