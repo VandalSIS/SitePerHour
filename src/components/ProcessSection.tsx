@@ -361,9 +361,9 @@ const ProcessSection = () => {
                         <div
                           className={`absolute -inset-8 rounded-[2.5rem] bg-gradient-to-br ${steps[active].accent} opacity-35 blur-3xl`}
                         />
-                        <div className="relative w-[11.5rem] h-[11.5rem] xl:w-[13.5rem] xl:h-[13.5rem] rounded-[2rem] border border-white/20 bg-gradient-to-b from-white/[0.09] to-white/[0.02] backdrop-blur-md shadow-[0_0_90px_-18px_hsl(var(--primary)/0.6),inset_0_1px_0_rgba(255,255,255,0.12)] flex items-center justify-center overflow-hidden">
-                          <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(255,255,255,0.12),transparent_55%)]" />
-                          <ActiveVisual className="relative w-[85%] h-[85%]" />
+                        <div className="relative w-[13rem] h-[13rem] xl:w-[15.5rem] xl:h-[15.5rem] rounded-[2rem] border border-white/20 bg-gradient-to-b from-white/[0.1] to-white/[0.03] backdrop-blur-md shadow-[0_0_90px_-18px_hsl(var(--primary)/0.6),inset_0_1px_0_rgba(255,255,255,0.12)] flex items-center justify-center overflow-hidden">
+                          <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(255,255,255,0.14),transparent_55%)]" />
+                          <ActiveVisual className="relative w-[92%] h-[92%]" />
                         </div>
                       </motion.div>
                     </AnimatePresence>
