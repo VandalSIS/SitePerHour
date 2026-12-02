@@ -158,10 +158,15 @@ const ro = {
     errorDesc: "Încearcă din nou peste puțin, sau reîncarcă pagina și retrimite formularul.",
     errorFields: "Te rugăm să completezi câmpurile obligatorii",
     phone: "Telefon",
+    phonePlaceholder: "+373 / +40 …",
+    whatsapp: "WhatsApp",
+    whatsappPlaceholder: "Număr pentru WhatsApp (opțional)",
+    optional: "opțional",
     emailLabel: "Email",
     location: "Locație",
     nameLabel: "Nume",
-    formOnlyHint: "Contact doar prin formularul de pe pagină — răspund în 24h.",
+    formOnlyHint:
+      "Preferăm formularul de mai jos. Telefon / WhatsApp opțional — dacă emailul nu merge. Răspundem în 24h.",
   },
   stack: {
     badge: "În spatele scenei",
@@ -238,7 +243,7 @@ const ro = {
       "Suntem o agenție digitală din Chișinău, Moldova. Pentru contact, folosește doar formularul de pe site.",
     s2Title: "2. Ce date colectăm",
     s2Body:
-      "Când folosești formularul de contact colectăm numele, emailul, subiectul și mesajul ca să îți putem răspunde. Log-urile serverului pot include IP și date tehnice pentru securitate și livrare.",
+      "Când folosești formularul de contact colectăm numele, emailul, subiectul și mesajul ca să îți putem răspunde. Telefonul și WhatsApp sunt opționale. Log-urile serverului pot include IP și date tehnice pentru securitate și livrare.",
     s3Title: "3. Cookie-uri",
     s3Body:
       "Esențiale: salvăm local alegerea ta (sph_cookie_consent) — Accept toate / Doar esențiale. Analiză (opțional): dacă alegi Accept toate, încărcăm analytics pentru vizite. Nu folosim cookie-uri de publicitate by default pe acest site.",

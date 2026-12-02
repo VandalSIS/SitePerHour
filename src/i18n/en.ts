@@ -158,10 +158,15 @@ const en = {
     errorDesc: "Please try again in a moment, or refresh and resubmit the form.",
     errorFields: "Please fill out all required fields",
     phone: "Phone",
+    phonePlaceholder: "+373 / +40 …",
+    whatsapp: "WhatsApp",
+    whatsappPlaceholder: "Number for WhatsApp (optional)",
+    optional: "optional",
     emailLabel: "Email",
     location: "Location",
     nameLabel: "Name",
-    formOnlyHint: "Contact only through the form on this page — reply within 24h.",
+    formOnlyHint:
+      "Prefer the form below. Optional phone / WhatsApp help if email fails — reply within 24h.",
   },
   stack: {
     badge: "Under the hood",
@@ -238,7 +243,7 @@ const en = {
       "We're a digital agency based in Chișinău, Moldova. For contact, use only the form on the website.",
     s2Title: "2. What we collect",
     s2Body:
-      "When you use the contact form we collect your name, email, subject and message so we can reply. Server logs may include IP address and basic technical data needed for security and delivery.",
+      "When you use the contact form we collect your name, email, subject and message so we can reply. Phone and WhatsApp are optional. Server logs may include IP address and basic technical data needed for security and delivery.",
     s3Title: "3. Cookies",
     s3Body:
       "Essential: we store your cookie choice locally (sph_cookie_consent) so we remember Accept all / Essential only. Analytics (optional): if you choose Accept all, we load analytics to measure visits. No advertising cookies are used by default on this site.",

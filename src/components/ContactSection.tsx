@@ -15,6 +15,8 @@ const ContactSection = () => {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
+    phone: "",
+    whatsapp: "",
     subject: "",
     message: "",
   });
@@ -59,7 +61,14 @@ const ContactSection = () => {
         title: t("contact.successTitle"),
         description: t("contact.successDesc"),
       });
-      setFormData({ name: "", email: "", subject: "", message: "" });
+      setFormData({
+        name: "",
+        email: "",
+        phone: "",
+        whatsapp: "",
+        subject: "",
+        message: "",
+      });
     } catch {
       toast({
         title: t("contact.errorTitle"),
@@ -113,6 +122,43 @@ const ContactSection = () => {
                     placeholder="your.email@example.com"
                     className="bg-muted border-border/50"
                     required
+                  />
+                </div>
+              </div>
+              <div className="grid sm:grid-cols-2 gap-6">
+                <div className="space-y-2">
+                  <label htmlFor="phone" className="block text-sm font-medium">
+                    {t("contact.phone")}{" "}
+                    <span className="text-muted-foreground font-normal">
+                      ({t("contact.optional")})
+                    </span>
+                  </label>
+                  <Input
+                    id="phone"
+                    name="phone"
+                    type="tel"
+                    value={formData.phone}
+                    onChange={handleChange}
+                    placeholder={t("contact.phonePlaceholder")}
+                    className="bg-muted border-border/50"
+                    autoComplete="tel"
+                  />
+                </div>
+                <div className="space-y-2">
+                  <label htmlFor="whatsapp" className="block text-sm font-medium">
+                    {t("contact.whatsapp")}{" "}
+                    <span className="text-muted-foreground font-normal">
+                      ({t("contact.optional")})
+                    </span>
+                  </label>
+                  <Input
+                    id="whatsapp"
+                    name="whatsapp"
+                    type="tel"
+                    value={formData.whatsapp}
+                    onChange={handleChange}
+                    placeholder={t("contact.whatsappPlaceholder")}
+                    className="bg-muted border-border/50"
                   />
                 </div>
               </div>
