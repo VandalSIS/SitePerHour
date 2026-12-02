@@ -136,7 +136,7 @@ const ro = {
       "Vezi progres în fiecare săptămână. Ajustăm din timp ca rezultatul să fie bun pentru clienții tăi — nu doar pentru portofoliu.",
     s4Title: "Lansare & creștere",
     s4Desc:
-      "Mergem live, setăm tracking-ul și te asigur că știi cum să folosești totul. Rămân disponibil când vrei să crești mai departe.",
+      "Mergem live, setăm tracking-ul și te asigurăm că știi cum să folosești totul. Rămânem alături când vrei să crești mai departe.",
   },
   contact: {
     badge: "Hai să te ajutăm",

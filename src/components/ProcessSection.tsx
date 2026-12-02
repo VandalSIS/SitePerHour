@@ -2,11 +2,10 @@
 
 import { useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Search, Pencil, Code, Rocket } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import SectionHeader from "@/components/motion/SectionHeader";
+import { PROCESS_VISUALS } from "@/components/ProcessVisuals";
 
-const STEP_ICONS = [Search, Pencil, Code, Rocket] as const;
 const STEP_KEYS = [
   { titleKey: "process.s1Title", descKey: "process.s1Desc", num: "01" },
   { titleKey: "process.s2Title", descKey: "process.s2Desc", num: "02" },
@@ -96,7 +95,7 @@ const ProcessSection = () => {
 
   const steps = STEP_KEYS.map((s, i) => ({
     ...s,
-    icon: STEP_ICONS[i],
+    Visual: PROCESS_VISUALS[i],
     accent: STEP_ACCENTS[i],
   }));
 
@@ -112,7 +111,7 @@ const ProcessSection = () => {
           />
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {steps.map((step, i) => {
-              const Icon = step.icon;
+              const Visual = step.Visual;
               return (
                 <motion.div
                   key={step.num}
@@ -120,13 +119,17 @@ const ProcessSection = () => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, margin: "-40px" }}
                   transition={{ duration: 0.4, delay: Math.min(i * 0.06, 0.24) }}
-                  className="bg-card/40 border border-white/10 rounded-2xl p-5"
+                  className="bg-card/40 border border-white/10 rounded-2xl p-5 overflow-hidden"
                 >
-                  <div className="flex items-center gap-3 mb-3">
-                    <div className="p-2.5 rounded-xl bg-primary/15 border border-primary/25">
-                      <Icon size={20} className="text-primary" />
-                    </div>
+                  <div className="flex items-center justify-between gap-3 mb-2">
                     <span className="label-mono text-primary/70">{step.num}</span>
+                    <div
+                      className={`h-16 w-16 rounded-xl bg-gradient-to-br ${step.accent} p-[1px]`}
+                    >
+                      <div className="h-full w-full rounded-[11px] bg-background/90 flex items-center justify-center">
+                        <Visual className="h-12 w-12" />
+                      </div>
+                    </div>
                   </div>
                   <h3 className="font-heading font-bold text-lg mb-2">
                     {t(step.titleKey)}
@@ -143,7 +146,7 @@ const ProcessSection = () => {
     );
   }
 
-  const ActiveIcon = steps[active].icon;
+  const ActiveVisual = steps[active].Visual;
   const circumference = 2 * Math.PI * 46;
   const ringProgress = (active + 1) / steps.length;
   const dashOffset = circumference - circumference * ringProgress;
@@ -228,15 +231,18 @@ const ProcessSection = () => {
                 </div>
               </div>
 
-              {/* Circle — stays with sticky stage */}
+              {/* Circle + custom illustration */}
               <div className="lg:col-span-7 flex items-center justify-center">
-                <div className="relative w-[min(100%,30rem)] aspect-square">
+                <div className="relative w-[min(100%,32rem)] aspect-square">
                   <div
-                    className={`absolute inset-[12%] rounded-full bg-gradient-to-br ${steps[active].accent} opacity-25 blur-[60px] transition-colors duration-700`}
+                    className={`absolute inset-[10%] rounded-full bg-gradient-to-br ${steps[active].accent} opacity-30 blur-[70px] transition-colors duration-700`}
                   />
+                  {/* Soft mesh accents */}
+                  <div className="absolute inset-[18%] rounded-full bg-[radial-gradient(circle_at_30%_30%,rgba(255,255,255,0.06),transparent_55%)] pointer-events-none" />
 
-                  <div className="absolute inset-0 rounded-full border border-dashed border-white/10" />
+                  <div className="absolute inset-0 rounded-full border border-dashed border-white/10 animate-[spin_48s_linear_infinite]" />
                   <div className="absolute inset-[6%] rounded-full border border-white/[0.07]" />
+                  <div className="absolute inset-[14%] rounded-full border border-white/[0.04]" />
 
                   <svg
                     className="absolute inset-[3%] w-[94%] h-[94%] -rotate-90"
@@ -257,11 +263,11 @@ const ProcessSection = () => {
                       r="46"
                       fill="none"
                       stroke="url(#processGrad)"
-                      strokeWidth="1.5"
+                      strokeWidth="1.8"
                       strokeLinecap="round"
                       strokeDasharray={circumference}
                       strokeDashoffset={dashOffset}
-                      className="transition-[stroke-dashoffset] duration-500 ease-out"
+                      className="transition-[stroke-dashoffset] duration-500 ease-out drop-shadow-[0_0_8px_rgba(96,165,250,0.45)]"
                     />
                     <defs>
                       <linearGradient
@@ -286,9 +292,9 @@ const ProcessSection = () => {
                     return (
                       <div
                         key={step.num}
-                        className={`absolute w-3 h-3 -ml-1.5 -mt-1.5 rounded-full border transition-all duration-400 ${
+                        className={`absolute w-3.5 h-3.5 -ml-[7px] -mt-[7px] rounded-full border transition-all duration-400 ${
                           i <= active
-                            ? "bg-primary border-primary scale-125 shadow-[0_0_12px_hsl(var(--primary)/0.8)]"
+                            ? "bg-primary border-primary scale-125 shadow-[0_0_14px_hsl(var(--primary)/0.85)]"
                             : "bg-background border-white/25"
                         }`}
                         style={{ left: `${x}%`, top: `${y}%` }}
@@ -296,7 +302,7 @@ const ProcessSection = () => {
                     );
                   })}
 
-                  <div className="absolute inset-0 flex items-center justify-center">
+                  <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
                     <AnimatePresence mode="wait">
                       <motion.span
                         key={steps[active].num}
@@ -304,7 +310,7 @@ const ProcessSection = () => {
                         animate={{ opacity: 1, scale: 1 }}
                         exit={{ opacity: 0, scale: 1.04 }}
                         transition={{ duration: 0.3 }}
-                        className="font-heading font-bold text-[10rem] xl:text-[12rem] leading-none tracking-[-0.07em] text-white/[0.05] select-none"
+                        className="font-heading font-bold text-[10rem] xl:text-[12rem] leading-none tracking-[-0.07em] text-white/[0.045] select-none"
                       >
                         {steps[active].num}
                       </motion.span>
@@ -315,31 +321,28 @@ const ProcessSection = () => {
                     <AnimatePresence mode="wait">
                       <motion.div
                         key={active}
-                        initial={{ opacity: 0, y: 12, scale: 0.94 }}
-                        animate={{ opacity: 1, y: 0, scale: 1 }}
-                        exit={{ opacity: 0, y: -10, scale: 0.96 }}
+                        initial={{ opacity: 0, y: 14, scale: 0.92, rotate: -2 }}
+                        animate={{ opacity: 1, y: 0, scale: 1, rotate: 0 }}
+                        exit={{ opacity: 0, y: -12, scale: 0.95, rotate: 2 }}
                         transition={{
-                          duration: 0.35,
+                          duration: 0.4,
                           ease: [0.22, 1, 0.36, 1],
                         }}
                         className="relative"
                       >
                         <div
-                          className={`absolute -inset-6 rounded-full bg-gradient-to-br ${steps[active].accent} opacity-30 blur-2xl`}
+                          className={`absolute -inset-8 rounded-[2.5rem] bg-gradient-to-br ${steps[active].accent} opacity-35 blur-3xl`}
                         />
-                        <div className="relative p-9 xl:p-11 rounded-[2rem] border border-white/15 bg-white/[0.04] backdrop-blur-md shadow-[0_0_80px_-20px_hsl(var(--primary)/0.55)]">
-                          <ActiveIcon
-                            size={80}
-                            className="text-primary"
-                            strokeWidth={1.15}
-                          />
+                        <div className="relative w-[11.5rem] h-[11.5rem] xl:w-[13.5rem] xl:h-[13.5rem] rounded-[2rem] border border-white/20 bg-gradient-to-b from-white/[0.09] to-white/[0.02] backdrop-blur-md shadow-[0_0_90px_-18px_hsl(var(--primary)/0.6),inset_0_1px_0_rgba(255,255,255,0.12)] flex items-center justify-center overflow-hidden">
+                          <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(255,255,255,0.12),transparent_55%)]" />
+                          <ActiveVisual className="relative w-[85%] h-[85%]" />
                         </div>
                       </motion.div>
                     </AnimatePresence>
                   </div>
 
                   <div className="absolute -bottom-1 left-0 right-0 flex justify-center">
-                    <p className="label-mono text-primary/80 bg-background/85 px-3 py-1 rounded-full border border-white/10 backdrop-blur-sm">
+                    <p className="label-mono text-primary/85 bg-background/90 px-3.5 py-1.5 rounded-full border border-white/12 backdrop-blur-sm shadow-[0_8px_24px_-12px_rgba(0,0,0,0.8)]">
                       {steps[active].num} — {t(steps[active].titleKey)}
                     </p>
                   </div>
